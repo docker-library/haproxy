@@ -3,7 +3,8 @@ set -Eeuo pipefail
 
 # https://www.haproxy.org/#last ("LTS" vs "latest")
 declare -A aliases=(
-	[3.4]='latest lts'
+	[3.5]='latest'
+	[3.4]='lts'
 )
 
 self="$(basename "$BASH_SOURCE")"
