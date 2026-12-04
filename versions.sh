@@ -15,7 +15,7 @@ versions=( "${versions[@]%/}" )
 defaultDebianSuite='trixie-slim'
 declare -A debianSuite=(
 )
-defaultAlpineVersion='3.24'
+defaultAlpineVersion='3.25'
 declare -A alpineVersion=(
 )
 
