@@ -51,8 +51,8 @@
   "3.6": {
     "alpine": "3.25",
     "debian": "trixie-slim",
-    "sha256": "0741ea47b7ad66139a9be73fa77008f1ae526f1f423d393ec3f65524b99e59f1",
-    "url": "https://www.haproxy.org/download/3.6/src/devel/haproxy-3.6-dev0.tar.gz",
-    "version": "3.6-dev0"
+    "sha256": "4d1671e90789d638874b4c0f7596636f7a429b341b6ff54398d5daa891c509c1",
+    "url": "https://www.haproxy.org/download/3.6/src/devel/haproxy-3.6-dev1.tar.gz",
+    "version": "3.6-dev1"
   }
 }
