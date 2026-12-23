@@ -30,9 +30,9 @@ RUN set -eux; \
 	mkdir /var/lib/haproxy; \
 	chown haproxy:haproxy /var/lib/haproxy
 
-ENV HAPROXY_VERSION 3.0.33
-ENV HAPROXY_URL https://www.haproxy.org/download/3.0/src/haproxy-3.0.33.tar.gz
-ENV HAPROXY_SHA256 a207f51aed9704050936b1d3785fead3fb703c3ccf3cc7e42e2f7ec9e7fa7706
+ENV HAPROXY_VERSION 3.0.35
+ENV HAPROXY_URL https://www.haproxy.org/download/3.0/src/haproxy-3.0.35.tar.gz
+ENV HAPROXY_SHA256 d4e04fdf9a57244d524309857c7a4c0dc39fdc03a81d90135b5e1843e858ce88
 
 # see https://sources.debian.net/src/haproxy/jessie/debian/rules/ for some helpful navigation of the possible "make" arguments
 RUN set -eux; \
