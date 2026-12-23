@@ -30,9 +30,9 @@
   "3.3": {
     "alpine": "3.25",
     "debian": "trixie-slim",
-    "sha256": "2adeefb2885d4f3ed24d3255247a65da8b244f8f29b8b6e89cbf1d00eeaea7a0",
-    "url": "https://www.haproxy.org/download/3.3/src/haproxy-3.3.20.tar.gz",
-    "version": "3.3.20"
+    "sha256": "e305c38145aa8b1c39c01f7cc684459d9c83b0b2aa53036cba746f1cec991890",
+    "url": "https://www.haproxy.org/download/3.3/src/haproxy-3.3.21.tar.gz",
+    "version": "3.3.21"
   },
   "3.4": {
     "alpine": "3.25",
