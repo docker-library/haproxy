@@ -74,6 +74,8 @@ RUN set -eux; \
 	\
 {{ if env.variant == "alpine" then ( -}}
 	apk add --no-cache --virtual .build-deps \
+# Alpine's gcc defaults to "-D_FORTIFY_SOURCE=2", which has no effect on musl without these headers
+		fortify-headers \
 		gcc \
 		libc-dev \
 		linux-headers \

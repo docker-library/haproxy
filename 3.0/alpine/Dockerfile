@@ -38,6 +38,8 @@ ENV HAPROXY_SHA256 d4e04fdf9a57244d524309857c7a4c0dc39fdc03a81d90135b5e1843e858c
 RUN set -eux; \
 	\
 	apk add --no-cache --virtual .build-deps \
+# Alpine's gcc defaults to "-D_FORTIFY_SOURCE=2", which has no effect on musl without these headers
+		fortify-headers \
 		gcc \
 		libc-dev \
 		linux-headers \
